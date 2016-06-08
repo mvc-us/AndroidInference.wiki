@@ -38,7 +38,7 @@ Activates all available location providers (GPS, cell/wifi, passive history by d
 * Reporting provider: from [Location.getProvider()](https://developer.android.com/reference/android/location/Location.html#getProvider())
 
 ## Power
-Battery and charging state
+Battery and charging state.
 * Charging: true if [BatteryManager.EXTRA_STATUS](https://developer.android.com/reference/android/os/BatteryManager.html#EXTRA_STATUS) is either [BATTERY_STATUS_CHARGING](https://developer.android.com/reference/android/os/BatteryManager.html#BATTERY_STATUS_CHARGING) or [BATTERY_STATUS_FULL](https://developer.android.com/reference/android/os/BatteryManager.html#BATTERY_STATUS_FULL)
 * On USB: true if [BatteryManager.EXTRA_PLUGGED](https://developer.android.com/reference/android/os/BatteryManager.html#EXTRA_PLUGGED) is [BATTERY_PLUGGED_USB](https://developer.android.com/reference/android/os/BatteryManager.html#BATTERY_PLUGGED_USB)
 * On AC: true if [BatteryManager.EXTRA_PLUGGED](https://developer.android.com/reference/android/os/BatteryManager.html#EXTRA_PLUGGED) is [BATTERY_PLUGGED_AC](https://developer.android.com/reference/android/os/BatteryManager.html#BATTERY_PLUGGED_AC)
@@ -50,5 +50,15 @@ Battery and charging state
 
 ## Sensors
 
+### Light
+
+### Proximity
+
+### Rotation
+
 # Continuous collection
 Updated continuously, but only reported periodically
+
+## Generic events
+
+## Step counter
