@@ -4,6 +4,7 @@ All data submissions are tagged with submission times in the form of year-month-
 Collected once per app installation.
 
 ## Device specifications
+Basic information about the host device
 * Manufacturer: from [Build.MANUFACTURER](https://developer.android.com/reference/android/os/Build.html#MANUFACTURER)
 * Model: from [Build.MODEL](https://developer.android.com/reference/android/os/Build.html#MODEL)
 * Android SDK level: from [Build.VERSION.SDK_INT](https://developer.android.com/reference/android/os/Build.VERSION.html#SDK_INT)
@@ -28,6 +29,26 @@ Reported whenever the app crashes unexpectedly
 
 # Periodic collection
 Polled and collected at regular intervals. For the purposes of this study, the reporting period is approximately 30 minutes, subject to [schedule batching](https://developer.android.com/reference/android/app/AlarmManager.html#setInexactRepeating(int,long,long,android.app.PendingIntent)) and [device sleep states](https://developer.android.com/reference/android/os/PowerManager.html).
+
+## Location
+Activates all available location providers (GPS, cell/wifi, passive history by default) for 3 seconds and reports [the best available](https://developer.android.com/guide/topics/location/strategies.html) fix.
+* Fix time: from [Location.getTime()](https://developer.android.com/reference/android/location/Location.html#getTime()), in year-month-day-hour:minute:second(timezone)
+* Latitude: from [Location.getLatitude()](https://developer.android.com/reference/android/location/Location.html#getLatitude())
+* Longitude: from [Location.getLongitude()](https://developer.android.com/reference/android/location/Location.html#getLongitude())
+* Reporting provider: from [Location.getProvider()](https://developer.android.com/reference/android/location/Location.html#getProvider())
+
+## Power
+Battery and charging state
+* Charging: true if [BatteryManager.EXTRA_STATUS](https://developer.android.com/reference/android/os/BatteryManager.html#EXTRA_STATUS) is either [BATTERY_STATUS_CHARGING](https://developer.android.com/reference/android/os/BatteryManager.html#BATTERY_STATUS_CHARGING) or [BATTERY_STATUS_FULL](https://developer.android.com/reference/android/os/BatteryManager.html#BATTERY_STATUS_FULL)
+* On USB: true if [BatteryManager.EXTRA_PLUGGED](https://developer.android.com/reference/android/os/BatteryManager.html#EXTRA_PLUGGED) is [BATTERY_PLUGGED_USB](https://developer.android.com/reference/android/os/BatteryManager.html#BATTERY_PLUGGED_USB)
+* On AC: true if [BatteryManager.EXTRA_PLUGGED](https://developer.android.com/reference/android/os/BatteryManager.html#EXTRA_PLUGGED) is [BATTERY_PLUGGED_AC](https://developer.android.com/reference/android/os/BatteryManager.html#BATTERY_PLUGGED_AC)
+* Charge level: presented as [BatteryManager.EXTRA_LEVEL](https://developer.android.com/reference/android/os/BatteryManager.html#EXTRA_LEVEL) / [BatteryManager.EXTRA_SCALE](https://developer.android.com/reference/android/os/BatteryManager.html#EXTRA_SCALE) (e.g., "57 / 100")
+* Temperature: the integer value of [BatteryManager.EXTRA_TEMPERATURE](https://developer.android.com/reference/android/os/BatteryManager.html#EXTRA_TEMPERATURE)
+* Voltage: the integer value of [BatteryManager.EXTRA_VOLTAGE](https://developer.android.com/reference/android/os/BatteryManager.html#EXTRA_VOLTAGE)
+
+## Screen
+
+## Sensors
 
 # Continuous collection
 Updated continuously, but only reported periodically
