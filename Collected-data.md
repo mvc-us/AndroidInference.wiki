@@ -16,7 +16,7 @@ Collected when certain events occur
 
 ## ACRA crash reports
 Reported whenever the app crashes unexpectedly
-* Android version: 
+* Android version: from [ACRA ANDROID_VERSION report field](https://github.com/ACRA/acra/wiki/ReportContent#android_version)
 * App version code: from [ACRA APP_VERSION_CODE report field](https://github.com/ACRA/acra/wiki/ReportContent#app_version_code)
 * App version name: from [ACRA APP_VERSION_NAME report field](https://github.com/ACRA/acra/wiki/ReportContent#app_version_name)
 * Hardware build: from [ACRA BUILD report field](https://github.com/ACRA/acra/wiki/ReportContent#build)
