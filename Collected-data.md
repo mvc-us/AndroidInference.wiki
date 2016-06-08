@@ -1,7 +1,7 @@
 All data submissions are tagged with submission times in the form of year-month-day-hour:minute:second(timezone)
 
 # One-time collection
-Collected once per app installation
+Collected once per app installation.
 
 ## Device specifications
 * Manufacturer: from [Build.MANUFACTURER](https://developer.android.com/reference/android/os/Build.html#MANUFACTURER)
@@ -12,7 +12,7 @@ Collected once per app installation
 * Git build short hash: the first seven digits of the [version hash](https://github.com/qtmdev/AndroidInference/commits/) from which this app was built
 
 # Event-triggered collection
-Collected when certain events occur
+Collected when certain events occur.
 
 ## ACRA crash reports
 Reported whenever the app crashes unexpectedly
@@ -27,5 +27,7 @@ Reported whenever the app crashes unexpectedly
 * App crash time: from [ACRA USER_CRASH_DATE report field](https://github.com/ACRA/acra/wiki/ReportContent#user_crash_date)
 
 # Periodic collection
+Polled and collected at regular intervals. For the purposes of this study, the reporting period is approximately 30 minutes, subject to [schedule batching](https://developer.android.com/reference/android/app/AlarmManager.html#setInexactRepeating(int,long,long,android.app.PendingIntent)) and [device sleep states](https://developer.android.com/reference/android/os/PowerManager.html).
 
 # Continuous collection
+Updated continuously, but only reported periodically
