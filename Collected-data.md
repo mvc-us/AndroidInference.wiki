@@ -1,4 +1,4 @@
-All data submissions are tagged with submission times in the form of year-month-day-hour:minute:second(timezone)
+All data submissions are tagged with submission times in the form of `year-month-day-hour:minute:second(timezone)`
 
 # One-time collection
 Collected once per app installation.
